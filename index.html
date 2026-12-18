@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Traceborn — Art Studio</title><link rel="stylesheet" href="style.css?v=2">
+<header><b><i id="logo"></i>Traceborn</b><span class="sep"></span><span class="muted">Studio</span><div class="grow"></div><button id="historyBtn" data-icon="history">History</button><button id="exportBtn" class="primary" data-icon="download">Export</button></header>
+<main><section>
+<div id="stage"><canvas id="art" width="1280" height="1000"></canvas><div id="corner"><small>PREVIEW</small></div><div id="zoom"><button id="minus">−</button><button id="reset">100%</button><button id="plus">+</button><button id="full" data-icon="full" title="Fullscreen"></button></div>
+<div id="notice" hidden></div></div>
+<div id="bottom"><div class="transport"><button id="play" title="Play or pause"></button><button id="replay" data-icon="repeat" title="Replay"></button><span id="now"></span><input id="seek" type="range" min="0" max="1000" value="1000" aria-label="Timeline"><span id="end"></span><button id="loop" data-icon="loop" title="Loop"></button></div>
+<div id="composer"><div class="row"><button id="upload" title="Upload image or video" data-icon="upload"></button><input type="file" id="file" accept="image/*,video/*" hidden><textarea rows="1" id="prompt" placeholder="Describe what you want to create…" aria-label="Art prompt"></textarea><button id="mic" data-icon="mic" title="Speak a prompt"></button><button id="go" class="primary" data-icon="spark">Generate</button></div><div id="voiceStatus" role="status" style="font-size:13px;color:#ccd7ff;padding:6px 10px;line-height:1.4" hidden></div><div id="attachment" hidden></div></div></div>
+</section><aside><h2><span data-icon="sliders">Customize</span><button id="defaults" data-icon="repeat" title="Reset controls"></button></h2>
+<label>Art style</label><div id="styles"></div>
+<label>Color palette</label><div id="colors"></div>
+<hr><div id="controls"></div><details><summary>More options</summary><div id="extra"></div>
+<label>Quote</label><input id="quote" placeholder="Add a line of text"><label><input type="checkbox" id="localVoice"> On-device voice (model download on first use)</label><label>Voice language</label><select id="lang"><option value="en-IN">English (India)</option><option value="hi-IN">Hindi</option><option value="en-US">English (US)</option></select><label><input type="checkbox" id="smart"> Use built-in AI if already available</label><button id="help">Prompt guide ↗</button></details>
+</aside></main>
+<dialog><div class="row"><h2 id="title"></h2><button id="closeBtn">✕</button></div><div id="body"></div></dialog>
+<script src="lion.js"></script><script src="app.js?v=4"></script></html>
+
+
