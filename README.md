@@ -75,7 +75,9 @@ Open [localhost:5173](http://localhost:5173/). No package installation or build 
 
 ## ☁️ Deployment
 
-Import the repository into Vercel, choose **Other** and serve the repository root as a static site. Leave build and install commands empty. Use HTTPS for microphone access.
+The [live studio](https://traceborn.vercel.app/) is linked to the `main` branch of [arupb4531/Traceborn](https://github.com/arupb4531/Traceborn) on Vercel.
+
+To deploy a fork, import the repository into Vercel, choose **Other** and serve the repository root as a static site. Leave build and install commands empty. Use HTTPS for microphone access.
 
 ## 🔒 Privacy & Browser Compatibility
 
