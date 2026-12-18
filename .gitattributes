@@ -1,0 +1,8 @@
+# Count the studio source, including compact CSS and HTML.
+app.js linguist-language=JavaScript -linguist-generated -linguist-vendored linguist-detectable
+speech.js linguist-language=JavaScript -linguist-generated -linguist-vendored linguist-detectable
+index.html linguist-language=HTML -linguist-generated -linguist-vendored linguist-detectable
+style.css linguist-language=CSS -linguist-generated -linguist-vendored linguist-detectable
+
+# This file is an embedded JPEG wrapped in a JS constant.
+lion.js linguist-generated -linguist-detectable
